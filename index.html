@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tribute to Sub Inspector Rajat Singh | Internship Experience</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f8fafc;
+            color: #333;
+            line-height: 1.6;
+            background-image: linear-gradient(to bottom, #f0f4f8, #e8f0f8);
+        }
+        
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            padding: 30px 20px;
+            background: linear-gradient(rgba(0, 40, 85, 0.9), rgba(0, 25, 60, 0.95)), url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?ixlib=rb-1.2.1&auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            border-radius: 0 0 15px 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+            margin-bottom: 30px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #003366, #ffcc00, #003366);
+            z-index: 1;
+        }
+        
+        .badge {
+            display: inline-block;
+            background-color: #ffcc00;
+            color: #003366;
+            padding: 8px 20px;
+            border-radius: 25px;
+            font-weight: 600;
+            margin-bottom: 15px;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+        
+        .subtitle {
+            font-size: 1.3rem;
+            margin-bottom: 25px;
+            opacity: 0.9;
+            font-weight: 300;
+        }
+        
+        .logo-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 40px;
+            margin-top: 25px;
+            flex-wrap: wrap;
+        }
+        
+        .logo {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            font-weight: 600;
+        }
+        
+        .logo-icon {
+            font-size: 2.8rem;
+            margin-bottom: 12px;
+            color: #ffcc00;
+            transition: transform 0.3s ease;
+        }
+        
+        .logo-link:hover .logo-icon {
+            transform: scale(1.1);
+        }
+        
+        .logo-link {
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+        
+        .logo-link:hover {
+            color: #ffcc00;
+        }
+        
+        .main-content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 35px;
+            margin-bottom: 45px;
+        }
+        
+        .message-box {
+            flex: 1;
+            min-width: 300px;
+            background-color: white;
+            border-radius: 15px;
+            padding: 35px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+            border-top: 5px solid #003366;
+            transition: transform 0.3s ease;
+        }
+        
+        .message-box:hover {
+            transform: translateY(-5px);
+        }
+        
+        .message-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #f0f4f8;
+        }
+        
+        .inspector-img {
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #003366, #0055aa);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 25px;
+            border: 4px solid #ffcc00;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .inspector-img i {
+            font-size: 3.2rem;
+            color: white;
+        }
+        
+        .inspector-info h3 {
+            color: #003366;
+            margin-bottom: 8px;
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+        
+        .inspector-info p {
+            color: #666;
+            font-size: 1rem;
+            line-height: 1.5;
+        }
+        
+        .message-text {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #444;
+        }
+        
+        .message-text p {
+            margin-bottom: 20px;
+        }
+        
+        .marriage-section {
+            background: linear-gradient(135deg, #fff8f8, #fff0f5);
+            border-left: 5px solid #ff3366;
+            padding: 25px;
+            margin: 25px 0;
+            border-radius: 10px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .marriage-section::before {
+            content: '💍';
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            font-size: 2rem;
+            opacity: 0.2;
+        }
+        
+        .marriage-section h4 {
+            color: #660033;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            font-size: 1.2rem;
+        }
+        
+        .marriage-section h4 i {
+            margin-right: 10px;
+            color: #ff3366;
+        }
+        
+        .heart-icon {
+            color: #ff3366;
+            animation: heartbeat 1.5s infinite;
+            display: inline-block;
+        }
+        
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+        
+        .intern-info {
+            flex: 1;
+            min-width: 300px;
+            background-color: white;
+            border-radius: 15px;
+            padding: 35px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+            border-top: 5px solid #ffcc00;
+            transition: transform 0.3s ease;
+        }
+        
+        .intern-info:hover {
+            transform: translateY(-5px);
+        }
+        
+        .info-card {
+            margin-bottom: 30px;
+            padding-bottom: 25px;
+            border-bottom: 2px solid #f0f4f8;
+        }
+        
+        .info-card:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+        
+        .info-card h3 {
+            color: #003366;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            font-size: 1.3rem;
+            font-weight: 700;
+        }
+        
+        .info-card h3 i {
+            margin-right: 12px;
+            color: #ffcc00;
+            font-size: 1.2rem;
+        }
+        
+        .info-detail {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            padding: 8px 0;
+        }
+        
+        .info-detail i {
+            width: 28px;
+            color: #003366;
+            font-size: 1.1rem;
+        }
+        
+        .signature {
+            margin-top: 35px;
+            text-align: right;
+            font-style: italic;
+            color: #003366;
+            font-weight: 600;
+            padding-top: 20px;
+            border-top: 2px solid #f0f4f8;
+        }
+        
+        .regards-line {
+            text-align: right;
+            margin-top: 25px;
+            margin-bottom: 10px;
+            font-style: italic;
+            color: #003366;
+            font-weight: 500;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 30px;
+            background-color: #003366;
+            color: white;
+            border-radius: 15px 15px 0 0;
+            margin-top: 40px;
+            position: relative;
+        }
+        
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #ffcc00, #003366, #ffcc00);
+        }
+        
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+        
+        .footer-logo {
+            font-weight: bold;
+            font-size: 1.3rem;
+            color: #ffcc00;
+        }
+        
+        .contact-info {
+            text-align: left;
+        }
+        
+        .copyright {
+            width: 100%;
+            margin-top: 25px;
+            padding-top: 25px;
+            border-top: 1px solid rgba(255, 255, 255, 0.15);
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+        
+        .map-link {
+            color: #ffcc00;
+            text-decoration: none;
+            transition: color 0.3s;
+            font-weight: 500;
+        }
+        
+        .map-link:hover {
+            color: #ffffff;
+            text-decoration: underline;
+        }
+        
+        .phone-link {
+            color: #003366;
+            text-decoration: none;
+            transition: color 0.3s;
+            font-weight: 500;
+        }
+        
+        .phone-link:hover {
+            color: #ff6600;
+        }
+        
+        @media (max-width: 768px) {
+            .main-content {
+                flex-direction: column;
+            }
+            
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            .logo-container {
+                gap: 25px;
+            }
+            
+            .footer-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .contact-info {
+                text-align: center;
+            }
+            
+            .message-header {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .inspector-img {
+                margin-right: 0;
+                margin-bottom: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="badge">Internship Experience</div>
+            <h1>Tribute to Sub Inspector Rajat Singh</h1>
+            <p class="subtitle">Uttar Pradesh Police | Azamgarh District</p>
+            
+            <div class="logo-container">
+                <div class="logo">
+                    <a href="https://www.mha.gov.in/en" class="logo-link" target="_blank">
+                        <div class="logo-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div>Ministry of Home Affairs</div>
+                    </a>
+                </div>
+                <div class="logo">
+                    <a href="https://uppolice.gov.in/#Home" class="logo-link" target="_blank">
+                        <div class="logo-icon">
+                            <i class="fas fa-gavel"></i>
+                        </div>
+                        <div>Uttar Pradesh Police</div>
+                    </a>
+                </div>
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <div>Sub Inspector</div>
+                </div>
+            </div>
+        </header>
+        
+        <div class="main-content">
+            <div class="message-box">
+                <div class="message-header">
+                    <div class="inspector-img">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <div class="inspector-info">
+                        <h3>Sub Inspector Rajat Singh</h3>
+                        <p>Uttar Pradesh Police</p>
+                        <p>Azamgarh District, Uttar Pradesh</p>
+                    </div>
+                </div>
+                
+                <div class="message-text">
+                    <p>Respected Sub Inspector Rajat Singh Sir,</p>
+                    
+                    <p>Although I did not get many opportunities to work closely with you during my internship, whatever time and work we shared together will always be memorable for me. I truly wish to work with you again in the future and learn from your experience. Your personality truly suits your role in the police department and left a positive impression on me.</p>
+                    
+                    <p>I'll also be working on the <strong>TrueFalse.com</strong> idea we discussed. Don't worry—if it becomes successful, I'll definitely give you full credit and royalty as promised 🙂.</p>
+                    
+                    <div class="marriage-section">
+                        <h4><i class="fas fa-heart"></i> Heartiest Congratulations on Your Marriage!</h4>
+                        <p>I wish you and your partner a very happy and prosperous married life. I'm sorry that I won't be able to attend the wedding, but my best wishes are always with you.</p>
+                    </div>
+                    
+                    <div class="regards-line">Warm regards,</div>
+                    
+                    <div class="signature">
+                        <div>Devansh</div>
+                        <div>IET Lucknow</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="intern-info">
+                <div class="info-card">
+                    <h3><i class="fas fa-user-graduate"></i> Internship Details</h3>
+                    <div class="info-detail">
+                        <i class="fas fa-briefcase"></i>
+                        <div><strong>Organization:</strong> Ministry of Home Affairs</div>
+                    </div>
+                    <div class="info-detail">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div><strong>Allocated District:</strong> Azamgarh, Uttar Pradesh</div>
+                    </div>
+                    <div class="info-detail">
+                        <i class="fas fa-shield-alt"></i>
+                        <div><strong>Police Department:</strong> Uttar Pradesh Police</div>
+                    </div>
+                </div>
+                
+                <div class="info-card">
+                    <h3><i class="fas fa-user-tie"></i> Officer Information</h3>
+                    <div class="info-detail">
+                        <i class="fas fa-id-badge"></i>
+                        <div><strong>Name:</strong> Sub Inspector Rajat Singh</div>
+                    </div>
+                    <div class="info-detail">
+                        <i class="fas fa-user-check"></i>
+                        <div><strong>Designation:</strong> Sub Inspector</div>
+                    </div>
+                    <div class="info-detail">
+                        <i class="fas fa-building"></i>
+                        <div><strong>Department:</strong> Uttar Pradesh Police</div>
+                    </div>
+                    <div class="info-detail">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div><strong>Location:</strong> Azamgarh District, UP</div>
+                    </div>
+                </div>
+                
+                <div class="info-card">
+                    <h3><i class="fas fa-user"></i> Intern Information</h3>
+                    <div class="info-detail">
+                        <i class="fas fa-signature"></i>
+                        <div><strong>Name:</strong> Devansh</div>
+                    </div>
+                    <div class="info-detail">
+                        <i class="fas fa-university"></i>
+                        <div><strong>Institute:</strong> IET Lucknow</div>
+                    </div>
+                    <div class="info-detail">
+                        <i class="fas fa-phone-alt"></i>
+                        <div><strong>Phone:</strong> <a href="tel:7607742455" class="phone-link">7607742455</a></div>
+                    </div>
+                    <div class="info-detail">
+                        <i class="fas fa-calendar-alt"></i>
+                        <div><strong>Duration:</strong> 12 Jan 2026 - 14 Feb 2026</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-shield-alt"></i> Uttar Pradesh Police
+                </div>
+                
+                <div class="contact-info">
+                    <p><i class="fas fa-map-marker-alt"></i> 
+                        <a href="https://maps.app.goo.gl/TUZHAnSUBSreTzudA?g_st=aw" class="map-link" target="_blank">
+                            Azamgarh District, Uttar Pradesh
+                        </a>
+                    </p>
+                    <p><i class="fas fa-globe"></i> Ministry of Home Affairs, Government of India</p>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>This page is a tribute to Sub Inspector Rajat Singh with congratulations on his marriage.</p>
+                <p>© 2026 Internship Experience | Created with respect and best wishes</p>
+            </div>
+        </footer>
+    </div>
+    
+    <script>
+        // Simple animation for page load
+        document.addEventListener('DOMContentLoaded', function() {
+            const elements = document.querySelectorAll('.message-box, .intern-info');
+            elements.forEach((el, index) => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(20px)';
+                
+                setTimeout(() => {
+                    el.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+                    el.style.opacity = '1';
+                    el.style.transform = 'translateY(0)';
+                }, 300 + (index * 200));
+            });
+            
+            // Add hover effect to cards
+            const cards = document.querySelectorAll('.message-box, .intern-info');
+            cards.forEach(card => {
+                card.addEventListener('mouseenter', function() {
+                    this.style.boxShadow = '0 15px 35px rgba(0, 0, 0, 0.15)';
+                });
+                
+                card.addEventListener('mouseleave', function() {
+                    this.style.boxShadow = '0 8px 25px rgba(0, 0, 0, 0.1)';
+                });
+            });
+            
+            // Add floating hearts animation
+            const marriageSection = document.querySelector('.marriage-section');
+            if (marriageSection) {
+                setInterval(() => {
+                    const heart = document.createElement('span');
+                    heart.innerHTML = '❤️';
+                    heart.style.position = 'absolute';
+                    heart.style.fontSize = '1.2rem';
+                    heart.style.opacity = '0.7';
+                    heart.style.left = Math.random() * 100 + '%';
+                    heart.style.top = '0';
+                    marriageSection.appendChild(heart);
+                    
+                    // Animate heart floating up
+                    let pos = 0;
+                    const floatInterval = setInterval(() => {
+                        pos += 1;
+                        heart.style.top = pos + 'px';
+                        heart.style.opacity = 0.7 - (pos / 80);
+                        
+                        if (pos > 80) {
+                            clearInterval(floatInterval);
+                            heart.remove();
+                        }
+                    }, 50);
+                }, 1500);
+            }
+        });
+    </script>
+</body>
+</html>
